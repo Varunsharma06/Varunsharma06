@@ -12,14 +12,14 @@ Six interactive projects built with JavaScript, HTML, CSS and SVG. Each opens wi
 
 [![Screenshots of Sheet Query, Note Finder, Runway, Flow Lens, Model Bench and Trendline](https://github.com/Varunsharma06/Varunsharma06/raw/main/studio-six.svg)](https://github.com/Varunsharma06/Varunsharma06/blob/main/studio-six.svg)
 
-| Live project | What to try |
-| :--- | :--- |
-| **[01 · Sheet Query](https://varunsharma06.github.io/Varunsharma06/#query)** | Group spreadsheet rows with commands like `Sum Sales by Region`. Supports plain CSV and tab-separated data. |
-| **[02 · Note Finder](https://varunsharma06.github.io/Varunsharma06/#notes)** | Rank passages by matching keywords and check the original line numbers. |
-| **[03 · Runway](https://varunsharma06.github.io/Varunsharma06/#runway)** | Adjust cash, revenue and expenses to estimate runway and see a 12-month cash projection. |
-| **[04 · Flow Lens](https://varunsharma06.github.io/Varunsharma06/#funnel)** | Find the steepest percentage drop between stages of a conversion funnel. |
-| **[05 · Model Bench](https://varunsharma06.github.io/Varunsharma06/#model)** | Calculate F1, precision, recall and specificity from a binary confusion matrix. |
-| **[06 · Trendline](https://varunsharma06.github.io/Varunsharma06/#forecast)** | Fit a least-squares line and forecast up to twelve months. |
+| Project | What to try | Live demo |
+| :--- | :--- | :--- |
+| **[01 · Sheet Query](https://github.com/Varunsharma06/sheet-query)** | Group spreadsheet rows with commands like `Sum Sales by Region`. Supports plain CSV and tab-separated data. | [Launch ↗](https://varunsharma06.github.io/sheet-query/) |
+| **[02 · Note Finder](https://github.com/Varunsharma06/note-finder)** | Rank passages by matching keywords and check the original line numbers. | [Launch ↗](https://varunsharma06.github.io/note-finder/) |
+| **[03 · Runway](https://github.com/Varunsharma06/runway-calculator)** | Adjust cash, revenue and expenses to estimate runway and see a 12-month cash projection. | [Launch ↗](https://varunsharma06.github.io/runway-calculator/) |
+| **[04 · Flow Lens](https://github.com/Varunsharma06/flow-lens)** | Find the steepest percentage drop between stages of a conversion funnel. | [Launch ↗](https://varunsharma06.github.io/flow-lens/) |
+| **[05 · Model Bench](https://github.com/Varunsharma06/model-bench)** | Calculate F1, precision, recall and specificity from a binary confusion matrix. | [Launch ↗](https://varunsharma06.github.io/model-bench/) |
+| **[06 · Trendline](https://github.com/Varunsharma06/trendline-forecast)** | Fit a least-squares line and forecast up to twelve months. | [Launch ↗](https://varunsharma06.github.io/trendline-forecast/) |
 
 ## What I’m learning
 
