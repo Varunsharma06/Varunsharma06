@@ -1,27 +1,30 @@
 # AI engineering & data analytics
 
-**Engineering student**  ·  Aspiring founder
+**Engineering student · Aspiring founder**
 
-I’m learning how to build AI tools that let people check the answers they get. My long-term goal is to start a company around a problem I can solve well.
+I’m learning to build tools that make data easier to question and results easier to check. My goal is to start a company around a problem I can solve well.
 
-## Product ideas
+## Studio Six
 
-### 01　Ask a spreadsheet
-*Concept · Natural language processing, SQL, data visualization*
+Six interactive projects built with JavaScript, HTML, CSS and SVG. Each opens with editable sample data. Calculations run in your browser.
 
-A shop owner asks, “Why did sales fall last week?” The first version would compare sales by product, show which changes accounted for the drop, and link every number to its source rows.
+[Open the studio](https://varunsharma06.github.io/Varunsharma06/) · [Source code](https://github.com/Varunsharma06/Varunsharma06/blob/main/index.html)
 
-### 02　Search your notes
-*Concept · Retrieval-augmented generation (RAG), semantic search*
+[![Screenshots of Sheet Query, Note Finder, Runway, Flow Lens, Model Bench and Trendline](https://github.com/Varunsharma06/Varunsharma06/raw/main/studio-six.svg)](https://github.com/Varunsharma06/Varunsharma06/blob/main/studio-six.svg)
 
-A study tool that answers questions from lecture notes and points to the exact passage. If the notes don’t cover a question, the tool should say so.
+| Live project | What to try |
+| :--- | :--- |
+| **[01 · Sheet Query](https://varunsharma06.github.io/Varunsharma06/#query)** | Group spreadsheet rows with commands like `Sum Sales by Region`. Supports plain CSV and tab-separated data. |
+| **[02 · Note Finder](https://varunsharma06.github.io/Varunsharma06/#notes)** | Rank passages by matching keywords and check the original line numbers. |
+| **[03 · Runway](https://varunsharma06.github.io/Varunsharma06/#runway)** | Adjust cash, revenue and expenses to estimate runway and see a 12-month cash projection. |
+| **[04 · Flow Lens](https://varunsharma06.github.io/Varunsharma06/#funnel)** | Find the steepest percentage drop between stages of a conversion funnel. |
+| **[05 · Model Bench](https://varunsharma06.github.io/Varunsharma06/#model)** | Calculate F1, precision, recall and specificity from a binary confusion matrix. |
+| **[06 · Trendline](https://varunsharma06.github.io/Varunsharma06/#forecast)** | Fit a least-squares line and forecast up to twelve months. |
 
 ## What I’m learning
 
-| Area | Questions I’m working on |
-| --- | --- |
-| Data analysis | How do missing values and duplicate rows change a result? |
-| AI engineering | How can I test whether a source supports an answer? |
-| Product design | Can someone verify a result without leaving the screen? |
+- **AI engineering** — retrieval, evaluation and checking answers against sources
+- **Analytics** — data quality, visualization and forecasting
+- **Product design** — making assumptions visible and results easy to verify
 
-**Open to collaboration** on student projects in AI, analytics and developer tools.
+Open to collaborating on student projects in AI, analytics and developer tools.
